@@ -19,9 +19,3 @@ profesional, responsabilidad, trabajo en equipo y enfoque en la mejora continua.
 - 😄 Me gusta el café, ir a cine, salir de viaje y conocer lugares nuevos.
 
 - ⚡ Tambien me gustan los videojuegos y las Inversiones.
-
-### Vias de contacto
-
-![Webside](https://www.linkedin.com/in/felipe-artunduaga-p56/)
-
-![Webside](https://img.shields.io/github/commit-activity/m/Pipx-mur/00Perso)
